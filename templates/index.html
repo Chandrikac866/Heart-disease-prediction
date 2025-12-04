@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>heart diease prediction</title>
+   <
+</head>
+<body>
+    <h1>heart diease prediction</h1>
+    <div class="login">
+        <form action="/predict" method="post">
+            
+            <input type="text" name="Age" placeholder="Age"><br><br>
+            <input type="text" name="Gender" placeholder="Gender"><br><br>
+            <input type="text" name="Blood Pressure" placeholder="Blood Pressure"><br><br>
+            <input type="text" name="Cholesterol Level" placeholder="Cholesterol Level"><br><br>
+            <input type="text" name="Exercise Habits" placeholder="Exercise Habits"><br><br>
+            <input type="text" name="Smoking" placeholder="Smoking"><br><br>
+            <input type="text" name="Family Heart Disease" placeholder="Family Heart Disease"><br><br>
+            <input type="text" name="Diabetes" placeholder="Diabetes"><br><br>
+            <input type="text" name="High Blood Pressure" placeholder="High Blood Pressure"><br><br>
+            <input type="text" name="Alcohol Consumption" placeholder="Alcohol Consumption"><br><br>
+            <input type="text" name="Stress Level" placeholder="Stress Level"><br><br>
+            <input type="text" name="Sleep Hours" placeholder="Sleep Hours"><br><br>
+            <input type="text" name="Sugar Consumption" placeholder="Sugar Consumption"><br><br>
+            <input type="text" name="Fasting Blood Sugar" placeholder="Fasting Blood Sugar"><br><br>
+          <button type="submit" name="submit"> predict</button>
+
+        </form>
+        
+    <h1>
+        {{Prediction_text}}
+    </h1>
+    </div>
+</body>
+</html>
